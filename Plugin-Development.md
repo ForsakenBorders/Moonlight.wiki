@@ -1,0 +1,1 @@
+As of the current moment, the plugin API is planned, but not currently supported. This article will be updated as this changes.
