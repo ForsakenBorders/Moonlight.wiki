@@ -1,0 +1,1 @@
+Mod Development is not directly supported. While Lunar may go out of his way to support minor things, such as a custom ChatComponent font or changing the PacketHandler class on the MinecraftClient class, he will not break his back in order to support mod development. A fork is expected to occur for mod development to be supported.
